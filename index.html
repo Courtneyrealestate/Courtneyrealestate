@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courtney Real Estate</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+color:#333;
+background:#ffffff;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+border-bottom:1px solid #eee;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:26px;
+font-weight:bold;
+letter-spacing:1px;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+.phone{
+background:#000;
+color:white;
+padding:10px 18px;
+border-radius:6px;
+text-decoration:none;
+}
+
+.hero{
+height:85vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+url('https://images.unsplash.com/photo-1560518883-ce09059eeffa');
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:30px;
+}
+
+.btn{
+background:white;
+color:black;
+padding:14px 28px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+margin:5px;
+}
+
+section{
+padding:80px 10%;
+}
+
+.about{
+display:flex;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:50%;
+border-radius:10px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+text-align:center;
+margin-top:40px;
+}
+
+.service-box{
+padding:30px;
+border:1px solid #eee;
+border-radius:10px;
+transition:0.3s;
+}
+
+.service-box:hover{
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.testimonial{
+background:#f6f6f6;
+text-align:center;
+font-style:italic;
+}
+
+.contact{
+display:flex;
+gap:50px;
+}
+
+.contact-info{
+width:40%;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+width:60%;
+}
+
+input, textarea{
+padding:14px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+button{
+padding:14px;
+border:none;
+background:black;
+color:white;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:40px;
+margin-top:40px;
+}
+
+@media(max-width:900px){
+
+.about{
+flex-direction:column;
+}
+
+.about img{
+width:100%;
+}
+
+.contact{
+flex-direction:column;
+}
+
+.contact-info, form{
+width:100%;
+}
+
+.hero h1{
+font-size:34px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Courtney Real Estate</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<a class="phone" href="tel:+15302368521">Call</a>
+
+</header>
+
+<section class="hero">
+
+<div>
+<h1>Helping You Find the Perfect Place to Call Home</h1>
+
+<p>Professional real estate guidance built on trust and dedication.</p>
+
+<a class="btn" href="#contact">Contact Me</a>
+
+</div>
+
+</section>
+
+<section id="about" class="about">
+
+<img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994">
+
+<div>
+
+<h2>About Courtney Real Estate</h2>
+
+<p>
+Courtney Real Estate helps buyers and sellers navigate the market with confidence. We focus on clear communication, expert advice, and smooth transactions for every client.
+</p>
+
+<p>
+Whether you're buying your first home or selling a property, we guide you every step of the way.
+</p>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 style="text-align:center">Our Services</h2>
+
+<div class="services">
+
+<div class="service-box">
+<h3>Home Buying</h3>
+<p>Find the right home that fits your needs and budget.</p>
+</div>
+
+<div class="service-box">
+<h3>Home Selling</h3>
+<p>Strategic marketing and expert negotiation.</p>
+</div>
+
+<div class="service-box">
+<h3>Real Estate Investing</h3>
+<p>Identify profitable investment opportunities.</p>
+</div>
+
+<div class="service-box">
+<h3>Market Analysis</h3>
+<p>Understand property values and trends.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="testimonial">
+
+<h2>Client Experience</h2>
+
+<p>"Courtney made our home buying process simple and stress-free."</p>
+
+</section>
+
+<section id="contact" class="contact">
+
+<div class="contact-info">
+
+<h2>Contact</h2>
+
+<p><strong>Email</strong><br>
+courtneyrealestate36@gmail.com</p>
+
+<p><strong>Phone</strong><br>
++1 530 236 8521</p>
+
+<p><strong>Location</strong><br>
+United States</p>
+
+</div>
+
+<form action="https://formspree.io/f/YOURFORMID" method="POST">
+
+<input type="text" name="name" placeholder="Name" required>
+
+<input type="email" name="email" placeholder="Email" required>
+
+<input type="tel" name="phone" placeholder="Phone">
+
+<textarea name="message" rows="5" placeholder="Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>Courtney Real Estate</p>
+
+<p>Email: courtneyrealestate36@gmail.com</p>
+
+<p>Phone: +1 530 236 8521</p>
+
+<p>© 2026 Courtney Real Estate</p>
+
+</footer>
+
+</body>
+</html>
